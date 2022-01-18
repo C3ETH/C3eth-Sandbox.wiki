@@ -1,6 +1,6 @@
 - ### Home
   - [Readme][Home]
-  - [Guidelines] [https://github.com/C3ETH/C3eth-Sandbox/wiki/Community-Guidelines]
+  - [Guidelines][guidelines]
 - ### Content
   - [New Content][content1]
 
