@@ -1,6 +1,6 @@
-COMMUNITY GUIDELINES
+## COMMUNITY GUIDELINES
 
-Welcome to the [company] community! This is a safe space to discuss [brand/products or values].
+Welcome to the community! This is a safe space to discuss [brand/products or values].
 
 We want everyone to be part of our community and have their voice heard.
 
