@@ -1,10 +1,6 @@
-## COMMUNITY GUIDELINES
+## Welcome to the community! 
 
-Welcome to the community! This is a safe space to discuss [brand/products or values].
-
-We want everyone to be part of our community and have their voice heard.
-
-We encourage your feedback and aim to respond to your comments as soon as possible. While we do moderate this community, we welcome open discussion. 
+This is a safe space to discuss stuff. We want everyone to be part of our community and have their voice heard. We encourage your feedback and aim to respond to your comments as soon as possible. While we do moderate this community, we welcome open discussion. 
 
 To help everyone enjoy our community, we ask that when you post, you keep in mind the following: 
 
