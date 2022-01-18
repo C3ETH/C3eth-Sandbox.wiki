@@ -1,7 +1,7 @@
 # Home 🏠
  - [Readme][Home]
  - [Guidelines][guidelines]
-# Add New Content 📰
+# Draft Website Content 📰
  - [Content - Catalyst T.V][content1]
 
 
