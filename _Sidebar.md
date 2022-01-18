@@ -1,8 +1,8 @@
-- ### Home 🏠
-  - [Readme][Home]
-  - [Guidelines][guidelines]
-- ### Content 📰
-  - [Catalyst T.V][content1]
+## Home 🏠
+ - [Readme][Home]
+ - [Guidelines][guidelines]
+## Content 📰
+ - [Catalyst T.V][content1]
 
 
 
