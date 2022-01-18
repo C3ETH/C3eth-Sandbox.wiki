@@ -1,4 +1,4 @@
-## Content - Catalyst T.V
+## Catalyst T.V
 
 _Add new documents for catalyst school_
 
