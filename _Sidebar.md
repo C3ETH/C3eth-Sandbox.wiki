@@ -2,10 +2,10 @@
   - [Readme][Home]
   - [Guidelines][guidelines]
 - ### Content
-  - [New Content][content1]
+  - [Catalyst T.V][content1]
 
 
 
 [home]: https://github.com/C3ETH/C3eth-Sandbox/wiki
 [guidelines]: https://github.com/C3ETH/C3eth-Sandbox/wiki/Community-Guidelines
-[content1]: https://github.com/C3ETH/C3eth-Sandbox/wiki/Add-New-Content#chapter-2
+[content1]: https://github.com/C3ETH/C3eth-Sandbox/wiki/New-Content#content---catalyst-tv
